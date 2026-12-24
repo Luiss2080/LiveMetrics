@@ -21,11 +21,17 @@ LiveMetrics es un **prototipo de dashboard**: un servidor Node emite cada segund
 aleatorios con fluctuación) por Socket.io y una interfaz React las dibuja en tarjetas y gráficos. **No** monitorea
 ninguna máquina real. Incluye login/registro con MySQL y JWT.
 
-> **Estado:** `npm run build` compila (verificado con `vite build`). Este README aún no incluye capturas de la interfaz.
+> **Estado:** `npm run build` compila (verificado con `vite build`).
 
 ## 🎬 Vista rápida
 
-Flujo según el código:
+Pantalla de acceso, capturada de la build de producción en local:
+
+<p align="center">
+  <img src="docs/screenshots/login.png" width="820" alt="Pantalla de acceso de LiveMetrics con inicio de sesión y registro" />
+</p>
+
+El panel no aparece en la captura porque necesita MySQL y el servidor en marcha. Flujo según el código:
 
 ```text
 /login ──(registro/login → POST /api/*, JWT en localStorage)──► /
